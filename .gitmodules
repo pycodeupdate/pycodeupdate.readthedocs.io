@@ -1,0 +1,3 @@
+[submodule "pycodeupdate"]
+	path = pycodeupdate
+	url = https://github.com/pycodeupdate/pycodeupdate.git
