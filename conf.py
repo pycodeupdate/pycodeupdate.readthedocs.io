@@ -3,7 +3,6 @@
 from datetime import datetime
 
 from packaging.version import Version
-
 from pycodeupdate.__version__ import __version__
 
 # Project metadata and package version.
@@ -17,7 +16,7 @@ description: str = (
 release: str = __version__
 parsed_version: Version = Version(release)
 version: str = f"{parsed_version.major}.{parsed_version.minor}"
-copyright: str = f"{datetime.now().year} {author}"
+copyright: str = f"{datetime.now().year} {author}"  # noqa: A001
 
 # Sphinx core: source formats, defaults, and build inputs.
 needs_sphinx: str = "9.2"
