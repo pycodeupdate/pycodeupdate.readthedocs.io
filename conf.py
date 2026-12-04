@@ -3,7 +3,6 @@
 from datetime import datetime
 
 from packaging.version import Version
-
 from pycodeupdate.__version__ import __version__
 
 # Project metadata and package version.
