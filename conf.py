@@ -39,6 +39,8 @@ exclude_patterns: list[str] = [
     ".git/**",
     "__pycache__",
     "**/__pycache__",
+    "pycodeupdate",
+    "pycodeupdate/**",
     "Thumbs.db",
     ".DS_Store",
     "README.md",
