@@ -118,8 +118,8 @@ html_domain_indices: bool = True
 html_use_index: bool = True
 html_baseurl: str = "https://pycodeupdate.readthedocs.io/"
 html_meta: dict[str, str] = {"description": description}
-# html_favicon: str = "_static/favicon.ico"
-# html_static_path: list[str] = ["_static"]
+html_static_path: list[str] = ["_static"]
+html_favicon: str = "_static/favicon.svg"
 
 # Furo colors, navigation, source links, and sidebar components.
 html_theme_options: dict[str, object] = {
