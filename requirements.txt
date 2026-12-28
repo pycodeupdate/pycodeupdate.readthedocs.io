@@ -2,7 +2,7 @@ pycodeupdate
 sphinx==9.2.0
 furo==2025.12.19
 matplotlib==3.11.2
-myst-parser==5.2.0
+myst-parser==5.2.1
 sphinx-design==0.8.0
 sphinx-sitemap==2.9.1
 sphinx-copybutton==0.5.2
